@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekklesia Ignatius Najogi Manurung — Web &amp; Data Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>Ekklesia.</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Skill</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge-pill">Web Development • Data &amp; Information Systems</span>
+          <h1>Membangun Aplikasi Web &amp; Alur Data yang <span>Jelas dan Berdampak</span>.</h1>
+          <p class="lead">
+            Mahasiswa di bidang computing, sistem informasi, dan data science yang terbiasa merancang antarmuka web responsif, membersihkan &amp; menganalisis data di Google Colab, serta menyusun skrip web scraping berbasis Python.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">Jelajahi Proyek</a>
+            <a href="#contact" class="btn secondary">Kontak &amp; Tautan</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-label">Fokus Utama</div>
+          <div class="stat-list">
+            <div class="stat-item">
+              <strong>Frontend &amp; Web App</strong>
+              <span>HTML5, CSS3, JavaScript, layout responsif &amp; deployment</span>
+            </div>
+            <div class="stat-item">
+              <strong>Data Cleaning &amp; EDA</strong>
+              <span>Python, Google Colab, eksplorasi dataset &amp; laporan temuan</span>
+            </div>
+            <div class="stat-item">
+              <strong>Scraping &amp; Database</strong>
+              <span>Ekstraksi data terstruktur ke CSV/Excel, SQL &amp; Go</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Profil Singkat</span>
+          <h2>Tentang Saya</h2>
+        </div>
+        <div class="about-box">
+          <p>
+            Saya senang mengubah ide maupun data mentah menjadi sesuatu yang rapi, mudah dipahami, dan siap dipakai. Mulai dari membangun tampilan situs responsif dan fitur interaktif hingga merapikan dataset serta mengotomatiskan pengambilan data, saya terbiasa memecah masalah teknis secara terstruktur.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Kemampuan Teknis</span>
+          <h2>Skill &amp; Tools</h2>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <div class="card-top">
+              <span class="tag tag-warm">Web</span>
+            </div>
+            <h3>Frontend &amp; Web Hosting</h3>
+            <p>Menyusun struktur halaman semantik, styling responsif mobile &amp; desktop, interaksi DOM, serta publikasi situs.</p>
+            <div class="chips">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>cPanel / GitHub Pages</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="tag tag-green">Data</span>
+            </div>
+            <h3>Data Analysis &amp; Scraping</h3>
+            <p>Membersihkan data tidak rapi, melakukan EDA, menyusun laporan rekomendasi, dan mengambil data web secara terstruktur.</p>
+            <div class="chips">
+              <span>Python</span>
+              <span>pandas</span>
+              <span>BeautifulSoup</span>
+              <span>Google Colab</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-top">
+              <span class="tag tag-dark">Systems</span>
+            </div>
+            <h3>Database &amp; Development</h3>
+            <p>Bekerja dengan basis data relasional, query terstruktur, serta alur pengembangan dan debugging harian.</p>
+            <div class="chips">
+              <span>SQL</span>
+              <span>Go</span>
+              <span>VS Code</span>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Karya Utama</span>
+          <h2>Proyek</h2>
+        </div>
+        <article class="card project-card">
+          <div class="card-top">
+            <span class="tag tag-warm">Web Application</span>
+            <span class="meta-note">soulina.eurekanamora.com</span>
+          </div>
+          <h3>Soul Ina — Web Katalog &amp; Bisnis Andaliman</h3>
+          <p>
+            Aplikasi web responsif untuk produk rempah Andaliman dengan dukungan bahasa Indonesia &amp; Inggris, galeri produk dan pameran hingga 5 foto dengan slideshow otomatis, keranjang belanja terintegrasi WhatsApp, serta panel admin untuk pengelolaan katalog, dokumentasi acara, dan laporan penjualan CSV.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Sinkronisasi Cloud &amp; Potong Stok Otomatis:</strong> Saat pesanan di-checkout, stok produk otomatis berkurang dan tersinkronisasi ke database cloud, mencakup data produk, pameran, foto halaman Tentang Kami, hingga pembaruan resi pengiriman.</li>
+            <li><strong>Kompresi Gambar Otomatis di Browser (&lt;canvas&gt;):</strong> Sebelum gambar produk atau pameran disimpan dan diproses, resolusi serta ukurannya diperkecil dan dikompres langsung melalui HTML5 <code>&lt;canvas&gt;</code> agar unggahan dan penyimpanan tetap ringan.</li>
+            <li><strong>Fallback Terjemahan Berlapis (API + Kamus Lokal):</strong> Fitur auto-translate ID → EN tidak hanya mengandalkan satu layanan API, melainkan dilengkapi mekanisme cadangan hingga kamus istilah lokal (seperti <em>Lake Toba</em>, <em>North Sumatra</em>, dan <em>Andaliman</em>).</li>
+          </ul>
+          <div class="chips">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>HTML5 Canvas</span>
+            <span>Supabase</span>
+            <span>Cropper.js</span>
+            <span>cPanel</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <<section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Terhubung</span>
+          <h2>Kontak &amp; Tautan</h2>
+        </div>
+        <div class="contact-card">
+          <p>
+            Terbuka untuk peluang magang, kolaborasi proyek web atau data, maupun diskusi seputar pengembangan sistem.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:ekklesiaign@gmail.com" class="contact-link">Email</a>
+            <a href="https://www.linkedin.com/in/ekklesia-manurung-046b4a452" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn</a>
+            <a href="https://github.com/ekklesiaign" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <span>© 2026 Ekklesia Ignatius Najogi Manurung</span>
+      <span>Built with HTML &amp; CSS</span>
+    </div>
+  </footer>
+</body>
+</html>
